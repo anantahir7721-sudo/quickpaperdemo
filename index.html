@@ -166,6 +166,18 @@ h1 em{font-style:normal;white-space:nowrap;background-image:linear-gradient(90de
 .hstat span{display:block;font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.4;font-weight:500}
 
 /* ---------- paper generator banner ---------- */
+.pgen.hi{margin-top:14px;margin-bottom:16px;position:relative;
+  background:linear-gradient(100deg,#FFF3C4,#FFD166 60%,#FFC53D);
+  border:1.5px solid rgba(200,140,0,.55);
+  box-shadow:0 0 0 4px rgba(245,179,1,.16),0 22px 40px -26px rgba(180,120,0,.85);
+  animation:pgenGlow 2.8s ease-in-out infinite}
+@keyframes pgenGlow{0%,100%{box-shadow:0 0 0 4px rgba(245,179,1,.16),0 22px 40px -26px rgba(180,120,0,.85)}50%{box-shadow:0 0 0 9px rgba(245,179,1,.10),0 24px 46px -26px rgba(180,120,0,1)}}
+.pgen.hi .pgentxt b{font-size:15px;color:#3F2F00}
+.pgen.hi .pgentxt i{color:#6B5500;font-size:11px}
+.pgen.hi .pgenic{background:rgba(255,255,255,.75);box-shadow:inset 0 1px 0 #fff}
+.pgen.hi .pgencta{background:#3F2F00;color:#FFE9A8;padding:8px 12px;border-radius:10px;font-size:11.5px}
+.pgenbadge{position:absolute;top:-9px;left:14px;background:#0A5F55;color:#fff;font-size:9.5px;font-weight:800;
+  letter-spacing:.6px;padding:3px 8px;border-radius:999px;box-shadow:0 6px 14px -8px rgba(10,95,85,.9)}
 .pgen{display:flex;align-items:center;gap:11px;margin-top:14px;padding:12px 14px;border-radius:18px;text-decoration:none;
   background:linear-gradient(100deg,rgba(255,255,255,.85),rgba(232,246,243,.9));
   border:1px solid rgba(18,165,148,.35);box-shadow:inset 0 1px 0 #fff,0 20px 38px -32px rgba(11,18,32,.7);
@@ -1043,18 +1055,19 @@ footer .about{color:rgba(255,255,255,.6);font-size:13.5px;line-height:1.75;margi
     <div class="bg"><span class="grid"></span><span class="glow g1"></span><span class="glow g2"></span></div>
     <div class="wrap hero2">
       <a class="eyebrow hot" href="paper.html"><i class="pulse"></i> એકમ કસોટી (દ્વિતીય સત્ર) — પેપર બનાવો <b>→</b></a>
+      <a class="pgen hi" href="paper.html">
+        <span class="pgenbadge">નવું</span>
+        <span class="pgenic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#7A4E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+        <span class="pgentxt"><b>એકમ કસોટી પેપર બનાવો</b><i>ધોરણ · વિષય પસંદ કરો → પ્રશ્નો પસંદ કરો → PDF ડાઉનલોડ</i></span>
+        <span class="pgencta">ખોલો →</span>
+      </a>
+
       <h1>
         <span class="line"><span>બોર્ડ પરીક્ષાની</span></span>
         <span class="line"><span>તૈયારી, હવે <em>ટૂ-ધ-પોઈન્ટ</em></span></span>
         <span class="line"><span>અને સચોટ.</span></span>
       </h1>
       <p class="lead">ધોરણ 10 ગુજરાતી માધ્યમ — <b>એપ</b> અને <b>પુસ્તકો</b>, બંને એક જ જગ્યાએ.</p>
-      <a class="pgen" href="paper.html">
-        <span class="pgenic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#0A5F55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
-        <span class="pgentxt"><b>એકમ કસોટી પેપર બનાવો</b><i>ધોરણ · વિષય પસંદ કરો → પ્રશ્નો પસંદ કરો → PDF ડાઉનલોડ</i></span>
-        <span class="pgencta">ખોલો →</span>
-      </a>
-
       <div class="dual">
         <div class="pane pane-app rv">
           <div class="panehead">
